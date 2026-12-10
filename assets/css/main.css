@@ -6244,3 +6244,12 @@ body {
     }
 
 }
+#services-list {
+    scroll-margin-top: 100px;
+}
+
+@media screen and (max-width: 960px) {
+    #services-list {
+        scroll-margin-top: 70px;
+    }
+}
